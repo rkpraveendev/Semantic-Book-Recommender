@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.venv1
+
+# Secret keys - NEVER push this
+.env
+
+# Local database
+chroma_db/
+.idea/
+
+# Data folder (if large)
+data/

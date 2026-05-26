@@ -1,0 +1,31 @@
+[project]
+name = "book-recommender"
+version = "0.1.0"
+description = "AI Book Recommender with RAG"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "pandas>=2.1.0",
+    "chromadb>=0.4.24",
+    "python-dotenv>=1.0.1",
+    "pydantic>=2.6.3",
+    "kagglehub>=0.2.0",
+    "ipykernel>=6.29.0",
+    "langchain-google-genai>=1.0.0",
+    "langchain-core>=0.1.0",
+    "transformers>=4.38.0",
+    "torch",
+    "gradio",
+    "scikit-learn",
+    "aiohttp",
+    "pillow",
+    "huggingface-hub",
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu126"
+url = "https://download.pytorch.org/whl/cu126"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu126" }
